@@ -1,0 +1,373 @@
+[
+  {
+    "id": 1,
+    "category": "신발",
+    "name": "[아디다스] 캠퍼스 00s 윈터 미드",
+    "item_type": "방한화",
+    "features": "검정색",
+    "seasons": [
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 2,
+    "category": "겉옷",
+    "name": "[스파오] 탈착 칼라 경량 퀄팅 재킷",
+    "item_type": "경량 패딩",
+    "features": "하얀색",
+    "seasons": [
+      "가을",
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 3,
+    "category": "상의",
+    "name": "[칙스] Camostar 긴팔 맨투맨 티셔츠",
+    "item_type": "긴팔 맨투맨",
+    "features": "오트밀색",
+    "seasons": [
+      "봄",
+      "가을",
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 4,
+    "category": "상의",
+    "name": "[칙스] Cats hands  긴팔 맨투맨 티셔츠",
+    "item_type": "긴팔 맨투맨",
+    "features": "멜란지색",
+    "seasons": [
+      "가을",
+      "겨울"
+    ],
+    "style": "",
+    "etc": "기모"
+  },
+  {
+    "id": 5,
+    "category": "겉옷",
+    "name": "[어반디타입] 유틸리티 MA1 자켓",
+    "item_type": "MA1 재킷",
+    "features": "민트색",
+    "seasons": [
+      "봄",
+      "가을",
+      "겨울"
+    ],
+    "style": "캐주얼",
+    "etc": ""
+  },
+  {
+    "id": 6,
+    "category": "기타",
+    "name": "[폭스바겐 와치] 라운드 버클 무광실버 벨트",
+    "item_type": "벨트",
+    "features": "18mm",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을",
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 7,
+    "category": "상의",
+    "name": "[더그린랩] 원숄더 셔링 롱슬리브",
+    "item_type": "롱슬리브",
+    "features": "검정색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "캐주얼",
+    "etc": "원숄더"
+  },
+  {
+    "id": 8,
+    "category": "하의",
+    "name": "[루나키후] 허재비 패치워크 코튼 벌룬 팬츠",
+    "item_type": "벌룬 팬츠",
+    "features": "브라운색",
+    "seasons": [
+      "봄",
+      "가을",
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 9,
+    "category": "하의",
+    "name": "[루나키후] 아키리호시 카고 벌룬 팬츠",
+    "item_type": "벌룬 팬츠",
+    "features": "검정색",
+    "seasons": [
+      "봄",
+      "가을",
+      "겨울"
+    ],
+    "style": "캐주얼, 스트릿",
+    "etc": "카고"
+  },
+  {
+    "id": 10,
+    "category": "상의",
+    "name": "[가까이 유니언즈] 포스타 스트라이프 배색 후드 집업",
+    "item_type": "후드집업",
+    "features": "네이비색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "",
+    "etc": "겨울 - 이너 착용 가능"
+  },
+  {
+    "id": 11,
+    "category": "상의",
+    "name": "[이스케이프프롬] 데빌 로고 프린트 슬림핏 반팔티",
+    "item_type": "반팔티",
+    "features": "하얀색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "",
+    "etc": "슬림핏"
+  },
+  {
+    "id": 12,
+    "category": "신발",
+    "name": "[나이키] 에어포스",
+    "item_type": "운동화",
+    "features": "하얀색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을",
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 13,
+    "category": "신발",
+    "name": "[컨버스] 기본",
+    "item_type": "스니커즈",
+    "features": "하얀색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을",
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 14,
+    "category": "신발",
+    "name": "[스파이더] 범퍼 슬리퍼",
+    "item_type": "슬리퍼",
+    "features": "검정색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 15,
+    "category": "겉옷",
+    "name": "[트래블] 콤비네이션 테이프 져지 트랙 자켓",
+    "item_type": "트랙 자켓",
+    "features": "아이보리색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "",
+    "etc": "겨울 - 이너 착용 가능"
+  },
+  {
+    "id": 16,
+    "category": "겉옷",
+    "name": "[롱패딩]",
+    "item_type": "롱패딩",
+    "features": "검정색",
+    "seasons": [
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 17,
+    "category": "겉옷",
+    "name": "[숏코트]",
+    "item_type": "숏코트",
+    "features": "회색",
+    "seasons": [
+      "겨울"
+    ],
+    "style": "떡볶이코트",
+    "etc": ""
+  },
+  {
+    "id": 18,
+    "category": "겉옷",
+    "name": "[미디패딩]",
+    "item_type": "미디패딩",
+    "features": "하얀색",
+    "seasons": [
+      "겨울"
+    ],
+    "style": "떡볶이 단추",
+    "etc": "소매 얼룩"
+  },
+  {
+    "id": 19,
+    "category": "하의",
+    "name": "[루나키후] 어항 버뮤다 팬츠",
+    "item_type": "5부 반바지",
+    "features": "인디고색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "캐주얼, 스트릿",
+    "etc": "허리 큼"
+  },
+  {
+    "id": 20,
+    "category": "상의",
+    "name": "[로맨틱크라운] 스키드 마크 티셔츠",
+    "item_type": "반팔티",
+    "features": "검정색, 라운드넥",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "",
+    "etc": "고양이 털 잘 붙음"
+  },
+  {
+    "id": 21,
+    "category": "상의",
+    "name": "[로맨틱크라운] 스매시 로고 티셔츠",
+    "item_type": "반팔티",
+    "features": "하얀색, 라운드넥",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "",
+    "etc": "오버핏"
+  },
+  {
+    "id": 22,
+    "category": "기타",
+    "name": "[로맨티누어] SN.32 BRACELET infinity leather",
+    "item_type": "팔찌",
+    "features": "가죽, 써지컬스틸",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을",
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 23,
+    "category": "겉옷",
+    "name": "[슈퍼서브] 워싱 크롭 데님 자켓",
+    "item_type": "크롭 자켓",
+    "features": "인디고블루, 차이나카라",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "",
+    "etc": "어깨 넓음"
+  },
+  {
+    "id": 24,
+    "category": "하의",
+    "name": "[엑스톤즈] 션샤인 와이드 버뮤다 데님 팬츠",
+    "item_type": "9부 반바지",
+    "features": "블루",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "스트릿",
+    "etc": "허리 큼"
+  },
+  {
+    "id": 25,
+    "category": "기타",
+    "name": "[로아드로아] 프리미어 소프트텐더 체크 머플러",
+    "item_type": "목도리",
+    "features": "하얀색 + 회색 체크",
+    "seasons": [
+      "겨울"
+    ],
+    "style": "",
+    "etc": ""
+  },
+  {
+    "id": 26,
+    "category": "기타",
+    "name": "[이더섬] 네크리스 모스 스트링 비즈 목걸이",
+    "item_type": "목걸이",
+    "features": "검정색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을",
+      "겨울"
+    ],
+    "style": "",
+    "etc": "길이 조절 가능"
+  },
+  {
+    "id": 27,
+    "category": "기타",
+    "name": "[나이키] 기본 볼캡",
+    "item_type": "캡모자",
+    "features": "하얀색",
+    "seasons": [
+      "봄",
+      "여름",
+      "가을"
+    ],
+    "style": "",
+    "etc": ""
+  }
+]

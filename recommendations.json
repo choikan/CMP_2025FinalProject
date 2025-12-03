@@ -1,0 +1,171 @@
+[
+  {
+    "datetime": "2025-12-03 00:41",
+    "city": "Seoul",
+    "weather_summary": "-6.2℃ (체감 -12.1℃), 맑음",
+    "advice_summary": "따뜻하고 캐주얼한 겨울 캠퍼스룩",
+    "advice": {
+      "summary": "따뜻하고 캐주얼한 겨울 캠퍼스룩",
+      "items": [
+        {
+          "category": "상의",
+          "name": "[칙스] Cats hands  긴팔 맨투맨 티셔츠"
+        },
+        {
+          "category": "하의",
+          "name": "[루나키후] 아키리호시 카고 벌룬 팬츠"
+        },
+        {
+          "category": "겉옷",
+          "name": "[롱패딩]"
+        },
+        {
+          "category": "신발",
+          "name": "[아디다스] 캠퍼스 00s 윈터 미드"
+        },
+        {
+          "category": "기타",
+          "name": "[로아드로아] 프리미어 소프트텐더 체크 머플러"
+        }
+      ],
+      "extra_tips": [
+        "겨울철 일교차가 크므로 보온성이 좋은 롱패딩으로 체온 유지하세요.",
+        "기모 처리된 긴팔 맨투맨으로 안쪽도 따듯하게 입을 수 있습니다.",
+        "방한화로 발도 따뜻하게 보호하며, 친구와 카페에서 편하게 활동 가능해요.",
+        "따뜻한 머플러로 목을 감싸 감기 예방에 신경 써 주세요."
+      ],
+      "image_keyword": "winter casual outfit",
+      "image_urls": [
+        "https://images.unsplash.com/photo-1613746310391-ffd7ed029d22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwxfHx3aW50ZXIlMjBjYXN1YWwlMjBvdXRmaXR8ZW58MHwxfHx8MTc2NDY5MDA3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+        "https://images.unsplash.com/photo-1737216076628-218180a09c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwyfHx3aW50ZXIlMjBjYXN1YWwlMjBvdXRmaXR8ZW58MHwxfHx8MTc2NDY5MDA3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+        "https://images.unsplash.com/photo-1760551937527-2bc6cfe45180?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwzfHx3aW50ZXIlMjBjYXN1YWwlMjBvdXRmaXR8ZW58MHwxfHx8MTc2NDY5MDA3OHww&ixlib=rb-4.1.0&q=80&w=1080"
+      ]
+    }
+  },
+  {
+    "datetime": "2025-12-03 00:43",
+    "city": "Busan",
+    "weather_summary": "3.0℃ (체감 -0.7℃), 맑음",
+    "advice_summary": "따뜻한 긴팔 맨투맨과롱패딩, 방한화로 바닷가 불꽃놀이 준비 완료",
+    "advice": {
+      "summary": "따뜻한 긴팔 맨투맨과롱패딩, 방한화로 바닷가 불꽃놀이 준비 완료",
+      "items": [
+        {
+          "category": "상의",
+          "name": "[칙스] Camostar 긴팔 맨투맨 티셔츠"
+        },
+        {
+          "category": "하의",
+          "name": "[루나키후] 아키리호시 카고 벌룬 팬츠"
+        },
+        {
+          "category": "겉옷",
+          "name": "[롱패딩]"
+        },
+        {
+          "category": "신발",
+          "name": "[아디다스] 캠퍼스 00s 윈터 미드"
+        },
+        {
+          "category": "기타",
+          "name": "[로아드로아] 프리미어 소프트텐더 체크 머플러"
+        }
+      ],
+      "extra_tips": [
+        "밤바다에 맞게 보온성을 고려해 롱패딩과 방한화를 선택하세요.",
+        "모자나 머플러로 포인트를 주어 스타일과 보온을 동시에 챙기세요.",
+        "불꽃놀이 중에는 따뜻한 무게감 있는 옷차림이 좋습니다."
+      ],
+      "image_keyword": "warm winter casual outfit",
+      "image_urls": [
+        "https://images.unsplash.com/photo-1760551938769-3ff33dc3cb34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwxfHx3YXJtJTIwd2ludGVyJTIwY2FzdWFsJTIwb3V0Zml0fGVufDB8MXx8fDE3NjQ2OTAxOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "https://images.unsplash.com/photo-1759600076914-3489f7c2eb41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwyfHx3YXJtJTIwd2ludGVyJTIwY2FzdWFsJTIwb3V0Zml0fGVufDB8MXx8fDE3NjQ2OTAxOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "https://images.unsplash.com/photo-1649315461860-c2be63c1c2c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwzfHx3YXJtJTIwd2ludGVyJTIwY2FzdWFsJTIwb3V0Zml0fGVufDB8MXx8fDE3NjQ2OTAxOTN8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      ]
+    }
+  },
+  {
+    "datetime": "2025-12-03 00:46",
+    "city": "Seoul",
+    "weather_summary": "-6.2℃ (체감 -12.1℃), 맑음",
+    "advice_summary": "겨울 도서관과 친구들과 외출에 적합한 따뜻하고 스타일리시한 캐주얼 룩",
+    "advice": {
+      "summary": "겨울 도서관과 친구들과 외출에 적합한 따뜻하고 스타일리시한 캐주얼 룩",
+      "items": [
+        {
+          "category": "상의",
+          "name": "[칙스] Camostar 긴팔 맨투맨 티셔츠"
+        },
+        {
+          "category": "하의",
+          "name": "[루나키후] 어항 버뮤다 팬츠"
+        },
+        {
+          "category": "겉옷",
+          "name": "[롱패딩]"
+        },
+        {
+          "category": "신발",
+          "name": "[아디다스] 캠퍼스 00s 윈터 미드"
+        },
+        {
+          "category": "기타",
+          "name": "[로아드로아] 프리미어 소프트텐더 체크 머플러"
+        }
+      ],
+      "extra_tips": [
+        "롱패딩과 머플러로 보온성을 높이고 스타일을 살려주세요.",
+        "겨울철엔 신발도 방한화로 따뜻하게 신는 것이 중요합니다.",
+        "도서관 내부는 온도가 다를 수 있으니 겉옷은 탈착이 편한 것으로 선택하세요."
+      ],
+      "image_keyword": "winter casual outfit",
+      "image_urls": [
+        "https://images.unsplash.com/photo-1613746310391-ffd7ed029d22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwxfHx3aW50ZXIlMjBjYXN1YWwlMjBvdXRmaXR8ZW58MHwxfHx8MTc2NDY5MDA3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+        "https://images.unsplash.com/photo-1737216076628-218180a09c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwyfHx3aW50ZXIlMjBjYXN1YWwlMjBvdXRmaXR8ZW58MHwxfHx8MTc2NDY5MDA3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+        "https://images.unsplash.com/photo-1760551937527-2bc6cfe45180?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwzfHx3aW50ZXIlMjBjYXN1YWwlMjBvdXRmaXR8ZW58MHwxfHx8MTc2NDY5MDA3OHww&ixlib=rb-4.1.0&q=80&w=1080"
+      ]
+    }
+  },
+  {
+    "datetime": "2025-12-03 00:47",
+    "city": "Seoul",
+    "weather_summary": "-6.2℃ (체감 -12.1℃), 맑음",
+    "advice_summary": "따뜻한 회색 숏코트에 검정 카고 벌룬 팬츠와 방한화로 겨울 학생룩 완성",
+    "advice": {
+      "summary": "따뜻한 회색 숏코트에 검정 카고 벌룬 팬츠와 방한화로 겨울 학생룩 완성",
+      "items": [
+        {
+          "category": "겉옷",
+          "name": "[숏코트]"
+        },
+        {
+          "category": "상의",
+          "name": "[칙스] Cats hands  긴팔 맨투맨 티셔츠"
+        },
+        {
+          "category": "하의",
+          "name": "[루나키후] 아키리호시 카고 벌룬 팬츠"
+        },
+        {
+          "category": "신발",
+          "name": "[아디다스] 캠퍼스 00s 윈터 미드"
+        },
+        {
+          "category": "기타",
+          "name": "[로아드로아] 프리미어 소프트텐더 체크 머플러"
+        }
+      ],
+      "extra_tips": [
+        "아침과 저녁 기온 차가 크니 머플러로 보온성을 높이세요.",
+        "숏코트와 카고 팬츠는 캐주얼하면서도 세련된 느낌을 줍니다.",
+        "서점에서는 코트를 벗어 실내 온도에 맞게 조절하세요."
+      ],
+      "image_keyword": "gray short coat winter outfit",
+      "image_urls": [
+        "https://images.unsplash.com/photo-1705050930471-193193fcbe00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwxfHxncmF5JTIwc2hvcnQlMjBjb2F0JTIwd2ludGVyJTIwb3V0Zml0fGVufDB8MXx8fDE3NjQ2OTA0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "https://images.unsplash.com/photo-1587971731870-f8199bc8fc32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwyfHxncmF5JTIwc2hvcnQlMjBjb2F0JTIwd2ludGVyJTIwb3V0Zml0fGVufDB8MXx8fDE3NjQ2OTA0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "https://images.unsplash.com/photo-1739620620741-f7b23ede3149?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4MzgzMDF8MHwxfHNlYXJjaHwzfHxncmF5JTIwc2hvcnQlMjBjb2F0JTIwd2ludGVyJTIwb3V0Zml0fGVufDB8MXx8fDE3NjQ2OTA0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      ]
+    }
+  }
+]

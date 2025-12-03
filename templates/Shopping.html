@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}AI 쇼핑{% endblock %}
+
+{% block content %}
+<section class="card" id="shopping-section">
+    <h2 class="page-title">AI 쇼핑</h2>
+    <p class="section-description">
+        어떤 옷을 살지 고민될 때, 가격·합리성·내 옷장과의 궁합까지 고려해 무엇을 살지 도와줍니다.
+    </p>
+
+    <div class="form-field">
+        <label for="shopping-input">코디 고민 입력</label>
+        <textarea id="shopping-input" rows="3"
+                  placeholder="예: 검은 롱코트 30만원이랑 하얀 숏패딩 20만원 중 뭘 살까 고민이야. 내 옷은 대부분 캐주얼이고, 겨울용 회색/검정 계열이 많아."></textarea>
+    </div>
+
+    <div class="button-row">
+        <button class="primary-btn" onclick="askShoppingAssistant()">쇼핑 추천 받기</button>
+    </div>
+
+    <div id="shopping-result" class="result-box">
+        <h3>쇼핑 추천 결과</h3>
+        <p class="muted">고민을 입력하고 추천을 받으면 이 영역에 결과가 표시됩니다.</p>
+    </div>
+</section>
+{% endblock %}

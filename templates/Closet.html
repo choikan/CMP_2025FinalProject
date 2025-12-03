@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block title %}옷장{% endblock %}
+
+{% block content %}
+<section class="card" id="closet-section">
+    <h2 class="page-title">옷장</h2>
+    <p class="section-description">
+        가지고 있는 옷을 등록해 두면, AI가 이 옷들을 기반으로 코디와 쇼핑을 추천해 줍니다.
+    </p>
+
+    <!-- 상단: 현재 등록된 옷 / 선택한 옷 정보 -->
+    <div class="closet-top-layout">
+        <div class="closet-list card-sub">
+            <h3>현재 등록된 옷</h3>
+            <div id="closet-list-container"></div>
+        </div>
+
+        <div class="selected-item card-sub">
+            <h3>선택한 옷 정보</h3>
+            <p class="muted small">
+                이름 또는 "수정" 버튼을 클릭하면 자세한 정보를 볼 수 있습니다.
+            </p>
+            <dl id="selected-item-detail" class="detail-list">
+                <div><dt>구분</dt><dd>-</dd></div>
+                <div><dt>이름</dt><dd>-</dd></div>
+                <div><dt>종류</dt><dd>-</dd></div>
+                <div><dt>특징</dt><dd>-</dd></div>
+                <div><dt>계절감</dt><dd>-</dd></div>
+                <div><dt>스타일</dt><dd>-</dd></div>
+                <div><dt>기타</dt><dd>-</dd></div>
+            </dl>
+        </div>
+    </div>
+
+    <!-- 하단: 내 옷 등록 -->
+    <div class="closet-form card-sub closet-form-wide">
+        <h3>내 옷 등록</h3>
+        <div class="form-grid">
+            <div class="form-field">
+                <label for="category-select">구분</label>
+                <select id="category-select">
+                    <option value="상의">상의</option>
+                    <option value="하의">하의</option>
+                    <option value="겉옷">겉옷</option>
+                    <option value="신발">신발</option>
+                    <option value="기타">기타</option>
+                </select>
+            </div>
+
+            <div class="form-field">
+                <label for="name-input">이름</label>
+                <input id="name-input" type="text" placeholder="예: 스투시 후드집업, 흑청 일자 바지 등" />
+            </div>
+
+            <div class="form-field">
+                <label for="type-input">종류</label>
+                <input id="type-input" type="text" placeholder="예: 니트, 반팔, 긴팔, 반바지, 긴바지 등" />
+            </div>
+
+            <div class="form-field">
+                <label for="features-input">특징</label>
+                <input id="features-input" type="text" placeholder="예: 하양, 검정, 회색 줄무늬" />
+            </div>
+
+            <div class="form-field">
+                <label>계절감 <span class="hint">(중복 선택 가능)</span></label>
+                <div class="season-checkboxes">
+                    <label><input type="checkbox" name="season" value="봄" /> 봄</label>
+                    <label><input type="checkbox" name="season" value="여름" /> 여름</label>
+                    <label><input type="checkbox" name="season" value="가을" /> 가을</label>
+                    <label><input type="checkbox" name="season" value="겨울" /> 겨울</label>
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label for="style-input">스타일</label>
+                <input id="style-input" type="text" placeholder="예: 캐주얼, 포멀, 스트릿, 미니멀 등" />
+            </div>
+
+            <div class="form-field full-width">
+                <label for="etc-input">기타</label>
+                <input id="etc-input" type="text" placeholder="예: 소매 얼룩, 자주 입는 옷 메모 등" />
+            </div>
+        </div>
+
+        <div class="button-row">
+            <button id="closet-submit-btn" class="primary-btn" onclick="submitClosetForm()">옷장에 추가</button>
+            <button class="ghost-btn" onclick="resetClosetForm()">입력 초기화</button>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <title>AI Fashion Advisor - {% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+<div class="app-wrapper">
+    <header class="app-header">
+        <div class="title-row">
+            <span class="logo">👚</span>
+            <div>
+                <h1>AI Fashion Advisor</h1>
+                <p class="subtitle">날씨와 내 옷장을 기반으로 오늘의 코디와 쇼핑까지 도와주는 웹 앱</p>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <a href="{{ url_for('closet_page') }}"
+               class="nav-link {% if request.path == url_for('closet_page') %}active{% endif %}">
+                <span class="nav-emoji">👗</span>
+                <span class="nav-label">옷장</span>
+            </a>
+
+            <a href="{{ url_for('coordi_page') }}"
+               class="nav-link {% if request.path == url_for('coordi_page') %}active{% endif %}">
+                <span class="nav-emoji">🔍</span>
+                <span class="nav-label">AI 코디</span>
+            </a>
+
+            <a href="{{ url_for('shopping_page') }}"
+               class="nav-link {% if request.path == url_for('shopping_page') %}active{% endif %}">
+                <span class="nav-emoji">🛒</span>
+                <span class="nav-label">AI 쇼핑</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="app-main">
+        {% block content %}{% endblock %}
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
